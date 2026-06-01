@@ -1,3 +1,4 @@
+# AS OF 1st of June 2026 THIS PROJECT HAS BEEN PUT ON HOLD INDEFINETLY
 # Website for talking
 ## Message other people and post to everyone public
 # Features when completed
